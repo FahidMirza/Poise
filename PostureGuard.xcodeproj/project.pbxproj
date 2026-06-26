@@ -1,0 +1,352 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BB1A856CCF5D770E7F8E9FD /* PostureGuardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 363B488C3E3399EBA6BE13AE /* PostureGuardApp.swift */; };
+		24781A44574C9D8E0821CB7D /* HeartRateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85FFFBE7B32EEC29B7AD3B81 /* HeartRateManager.swift */; };
+		314AD75D515B7CBC86A9629D /* BreathingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B949CDE83E797088C4609F95 /* BreathingView.swift */; };
+		3205B2AE2ECF9DE3BA15BA69 /* MotionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0784CB1FEC630F2C88243B73 /* MotionEngine.swift */; };
+		35C5CA5C954EAA69956A278B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7950E7BFC136A01FCE9545DC /* ContentView.swift */; };
+		6093EA32721AEEC6CD885595 /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6B3750D946B9BBBAE292DED5 /* CoreMotion.framework */; };
+		69C1F544B7C40F2C7DB8D8C9 /* MenuBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09B3FF302A4E3A03CB47663D /* MenuBarView.swift */; };
+		75548329852E46C296E11FB2 /* PostureManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3CFCA6E144F9A71B5DCDDF /* PostureManager.swift */; };
+		84410767ACFE505F960EF629 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D05598E8787A1E8A6507B030 /* Assets.xcassets */; };
+		881D8DFCEAFA6B8DBF8867BC /* BreathingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD26091ACECB021FD86E4F4 /* BreathingManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0784CB1FEC630F2C88243B73 /* MotionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionEngine.swift; sourceTree = "<group>"; };
+		09B3FF302A4E3A03CB47663D /* MenuBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarView.swift; sourceTree = "<group>"; };
+		147DBA651EE14438E721C58E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		363B488C3E3399EBA6BE13AE /* PostureGuardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureGuardApp.swift; sourceTree = "<group>"; };
+		6B3750D946B9BBBAE292DED5 /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
+		6B3CFCA6E144F9A71B5DCDDF /* PostureManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PostureManager.swift; sourceTree = "<group>"; };
+		6CD26091ACECB021FD86E4F4 /* BreathingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingManager.swift; sourceTree = "<group>"; };
+		7503757193C3A7B0637F2896 /* PostureGuard.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PostureGuard.entitlements; sourceTree = "<group>"; };
+		7950E7BFC136A01FCE9545DC /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		7F85056FC5A15232BB298862 /* PostureGuard.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PostureGuard.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		85FFFBE7B32EEC29B7AD3B81 /* HeartRateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeartRateManager.swift; sourceTree = "<group>"; };
+		B949CDE83E797088C4609F95 /* BreathingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BreathingView.swift; sourceTree = "<group>"; };
+		D05598E8787A1E8A6507B030 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F5D6380063D343C2AC5DDB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6093EA32721AEEC6CD885595 /* CoreMotion.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		14F8E8F35A9F7A8C60DDD3C6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6B3750D946B9BBBAE292DED5 /* CoreMotion.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F0F33F4AF94F80945F29EE3A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7F85056FC5A15232BB298862 /* PostureGuard.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F8E686EAAADB468B12CACE62 = {
+			isa = PBXGroup;
+			children = (
+				FD8D83CEC5CE2F03C56ADEDF /* Sources */,
+				14F8E8F35A9F7A8C60DDD3C6 /* Frameworks */,
+				F0F33F4AF94F80945F29EE3A /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FD8D83CEC5CE2F03C56ADEDF /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D05598E8787A1E8A6507B030 /* Assets.xcassets */,
+				6CD26091ACECB021FD86E4F4 /* BreathingManager.swift */,
+				B949CDE83E797088C4609F95 /* BreathingView.swift */,
+				7950E7BFC136A01FCE9545DC /* ContentView.swift */,
+				85FFFBE7B32EEC29B7AD3B81 /* HeartRateManager.swift */,
+				147DBA651EE14438E721C58E /* Info.plist */,
+				09B3FF302A4E3A03CB47663D /* MenuBarView.swift */,
+				0784CB1FEC630F2C88243B73 /* MotionEngine.swift */,
+				7503757193C3A7B0637F2896 /* PostureGuard.entitlements */,
+				363B488C3E3399EBA6BE13AE /* PostureGuardApp.swift */,
+				6B3CFCA6E144F9A71B5DCDDF /* PostureManager.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3B392A9AFF0AD6D01747D26E /* PostureGuard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC84459D193709E520F81B12 /* Build configuration list for PBXNativeTarget "PostureGuard" */;
+			buildPhases = (
+				44700760958AD45E0AD4B91F /* Sources */,
+				BF960DCA288C725845E6469D /* Resources */,
+				4F5D6380063D343C2AC5DDB6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PostureGuard;
+			packageProductDependencies = (
+			);
+			productName = PostureGuard;
+			productReference = 7F85056FC5A15232BB298862 /* PostureGuard.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0E23BF909D8B1571B3CFC15F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					3B392A9AFF0AD6D01747D26E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A5D99AE9C074508A1B085368 /* Build configuration list for PBXProject "PostureGuard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F8E686EAAADB468B12CACE62;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F0F33F4AF94F80945F29EE3A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3B392A9AFF0AD6D01747D26E /* PostureGuard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BF960DCA288C725845E6469D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84410767ACFE505F960EF629 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		44700760958AD45E0AD4B91F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				881D8DFCEAFA6B8DBF8867BC /* BreathingManager.swift in Sources */,
+				314AD75D515B7CBC86A9629D /* BreathingView.swift in Sources */,
+				35C5CA5C954EAA69956A278B /* ContentView.swift in Sources */,
+				24781A44574C9D8E0821CB7D /* HeartRateManager.swift in Sources */,
+				69C1F544B7C40F2C7DB8D8C9 /* MenuBarView.swift in Sources */,
+				3205B2AE2ECF9DE3BA15BA69 /* MotionEngine.swift in Sources */,
+				1BB1A856CCF5D770E7F8E9FD /* PostureGuardApp.swift in Sources */,
+				75548329852E46C296E11FB2 /* PostureManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		654D8862AB6F5FA95200CA57 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.postureguard.app;
+				PRODUCT_NAME = PostureGuard;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		851FF464F62C05B325ED881A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.postureguard.app;
+				PRODUCT_NAME = PostureGuard;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		9A5A29627C591855146AA39A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/PostureGuard.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		AE556964EEA9D18343FBB456 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Sources/PostureGuard.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Sources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A5D99AE9C074508A1B085368 /* Build configuration list for PBXProject "PostureGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				851FF464F62C05B325ED881A /* Debug */,
+				654D8862AB6F5FA95200CA57 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AC84459D193709E520F81B12 /* Build configuration list for PBXNativeTarget "PostureGuard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A5A29627C591855146AA39A /* Debug */,
+				AE556964EEA9D18343FBB456 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0E23BF909D8B1571B3CFC15F /* Project object */;
+}

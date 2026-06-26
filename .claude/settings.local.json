@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcode-select -p)",
+      "Bash(xcrun --find xcodebuild)",
+      "Bash(swift --version)",
+      "Bash(brew list *)",
+      "Bash(brew install *)",
+      "Bash(xcodegen generate *)",
+      "Bash(xcodebuild -project PostureGuard.xcodeproj -scheme PostureGuard -configuration Debug build CODE_SIGN_IDENTITY=\"-\" CODE_SIGNING_REQUIRED=NO CODE_SIGNING_ALLOWED=NO)",
+      "Bash(xcodebuild -project PostureGuard.xcodeproj -scheme PostureGuard -configuration Debug build)",
+      "Bash(xcodebuild -project Poise.xcodeproj -scheme Poise -configuration Debug build)"
+    ]
+  }
+}
